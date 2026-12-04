@@ -83569,7 +83569,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "f",
@@ -122050,7 +122050,7 @@
       "etym": "From in- + gemō.\n",
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 1,
+      "learnedTime": 2,
       "quizResults": [
         "n",
         "n",
@@ -193536,7 +193536,7 @@
       "etym": "From dis- (“assunder, apart, utterly”) + tendō (“stretch”).\n",
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 1,
+      "learnedTime": 2,
       "quizResults": [
         "n",
         "n",
@@ -273584,7 +273584,7 @@
       "etym": "From Proto-Italic *merēō, from earlier *merējō, from Proto-Indo-European *(s)mr̥-éh₁-yeti, from *(s)mer- (“to assign, allot”).\n",
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 1,
+      "learnedTime": 2,
       "quizResults": [
         "n",
         "n",
@@ -294664,7 +294664,7 @@
       "etym": "From in- (“not”) + firmus (“strong, firm”), from Proto-Italic *en- from Proto-Indo-European *n̥- (“not”) + Proto-Italic *fermos from root Proto-Indo-European *dʰer- (“to hold, support”).\n",
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 1,
+      "learnedTime": 2,
       "quizResults": [
         "n",
         "n",
@@ -294757,7 +294757,7 @@
       "etym": "Perfect passive participle of faciō (“do, make”).\n",
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 1,
+      "learnedTime": 2,
       "quizResults": [
         "n",
         "n",
@@ -322200,7 +322200,7 @@
       "etym": "From de- (“from, away from, down from”) + mittō (“send; emit; throw, cast”).\n",
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 1,
+      "learnedTime": 2,
       "quizResults": [
         "n",
         "n",
@@ -329119,7 +329119,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"la\">Rex <b>appellandus</b> est.</i><dd><span class=\"e-translation\">The king <b>is to be addressed</b>.</span></dd>",
       "word": "appellandus",
-      "wordType": "adjective"
+      "wordType": "adjective",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -373420,7 +373421,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"la\">Per <b>semitam</b> ambulāmus.</i><dd><span class=\"e-translation\">We walk along the <b>footpath</b>.</span></dd>",
       "word": "semita",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -380032,7 +380034,8 @@
       "snoozed": false,
       "usage": "<b>106 <small class=\"ce-date\"><a href=\"/wiki/Appendix:Glossary#BCE\" title=\"Appendix:Glossary\"><span title=\"Glossary and display preference\">BCE</span></a></small> – 43 <small class=\"ce-date\"><a href=\"/wiki/Appendix:Glossary#BCE\" title=\"Appendix:Glossary\"><span title=\"Glossary and display preference\">BCE</span></a></small></b>, <a href=\"https://en.wikipedia.org/wiki/Cicero\" class=\"extiw\" title=\"w:Cicero\">Cicero</a>, <i>In Catilinam</i> 2.13.29:<dd><span class=\"Latn e-quotation\" lang=\"la\">sed hic praesentes suo <b>numine</b> atque auxilio sua templa atque urbis tecta defendunt</span><dd>but standing here, they defend their temples and the buildings of their city with their <b>divine will</b> and aid</dd></dd>",
       "word": "numen",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -439462,7 +439465,8 @@
       "type": "verb",
       "usage": "<i class=\"Latn mention e-example\" lang=\"la\">Puer in lectō <b>cubitat</b>.</i><dd><span class=\"e-translation\">The boy <b>lies down</b> on the bed.</span></dd>",
       "word": "cubito",
-      "wordType": "verb"
+      "wordType": "verb",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -439528,7 +439532,8 @@
       "snoozed": false,
       "usage": "<b>29 <small class=\"ce-date\"><a href=\"/wiki/Appendix:Glossary#BCE\" title=\"Appendix:Glossary\"><span title=\"Glossary and display preference\">BCE</span></a></small> – 19 <small class=\"ce-date\"><a href=\"/wiki/Appendix:Glossary#BCE\" title=\"Appendix:Glossary\"><span title=\"Glossary and display preference\">BCE</span></a></small></b>, <a href=\"https://en.wikipedia.org/wiki/Virgil\" class=\"extiw\" title=\"w:Virgil\">Vergilius</a>, <i><a href=\"https://en.wikipedia.org/wiki/Aeneid\" class=\"extiw\" title=\"w:Aeneid\">Aeneis</a></i> <a href=\"https://en.wikisource.org/wiki/la:Aeneis/Liber_II#565\" class=\"extiw\" title=\"s:la:Aeneis/Liber II\">2.569–570</a>:<dd><span class=\"Latn e-quotation\" lang=\"la\">“[...] dant clāram incendia lūcem / <b>errantī</b> passimque oculōs per cūncta ferentī.”</span><dd>“[...] the fires gave bright light to my eyes, [so I could see Helen,] and [she] <b>by wandering</b> here and there, through [it] all [was still] surviving.”</dd></dd>",
       "word": "errāns",
-      "wordType": "adjective"
+      "wordType": "adjective",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -439608,7 +439613,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"la\">Fūr in silvā <b>repertus</b> est.</i><dd><span class=\"e-translation\">The thief was <b>found</b> in the forest.</span></dd>",
       "word": "repertus",
-      "wordType": "adjective"
+      "wordType": "adjective",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -439626,7 +439632,8 @@
       "seen": 0,
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Das ist <b>unerlässlich</b>.</i><dd><span class=\"e-translation\">That is <b>indispensable</b>.</span></dd>",
-      "word": "unerlasslich"
+      "word": "unerlasslich",
+      "learnedTime": 1
     },
     {
       "book": "German",
