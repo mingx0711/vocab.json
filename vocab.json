@@ -281374,7 +281374,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -384702,7 +384702,7 @@
       "definition": "to accept",
       "gender": "",
       "hasChecked": true,
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -445898,7 +445898,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Ehrenamtliche Arbeit hilft dabei, den <b>sozialen Zusammenhalt stärken</b>.</i><dd><span class=\"e-translation\">Volunteering helps to <b>strengthen social cohesion</b>.</span></dd>",
       "word": "sozialen Zusammenhalt stärken",
-      "wordType": "verb"
+      "wordType": "verb",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -445918,7 +445919,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Durch offene Gespräche lässt sich oft ein <b>Generationenkonflikt entschärfen</b>.</i><dd><span class=\"e-translation\">Open discussions can often <b>defuse a generational conflict</b>.</span></dd>",
       "word": "Generationenkonflikte entschärfen",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -445937,7 +445939,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Die Stadt will das <b>ehrenamtliche Engagement fördern</b>.</i><dd><span class=\"e-translation\">The city wants to <b>promote volunteer work</b>.</span></dd>",
       "word": "ehrenamtliches Engagement fördern",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     }
   ]
 }
