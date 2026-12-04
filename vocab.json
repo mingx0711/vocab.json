@@ -255670,7 +255670,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "la",
-      "learnedTime": 1,
+      "learnedTime": 2,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -438285,7 +438285,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"la\">Tēlum in scūtō <b>īnfīxum</b> est.</i><dd><span class=\"e-translation\">The spear was <b>fixed</b> in the shield.</span></dd>",
       "word": "īnfīxus",
-      "wordType": "adjective"
+      "wordType": "adjective",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -438725,7 +438726,8 @@
       "type": "verb",
       "usage": "<b>29 <small class=\"ce-date\"><a href=\"/wiki/Appendix:Glossary#BCE\" title=\"Appendix:Glossary\"><span title=\"Glossary and display preference\">BCE</span></a></small> – 19 <small class=\"ce-date\"><a href=\"/wiki/Appendix:Glossary#BCE\" title=\"Appendix:Glossary\"><span title=\"Glossary and display preference\">BCE</span></a></small></b>, <a href=\"https://en.wikipedia.org/wiki/Virgil\" class=\"extiw\" title=\"w:Virgil\">Vergilius</a>, <i><a href=\"https://en.wikipedia.org/wiki/Aeneid\" class=\"extiw\" title=\"w:Aeneid\">Aeneis</a></i> <a href=\"https://en.wikisource.org/wiki/la:Aeneis/Liber_VIII#420\" class=\"extiw\" title=\"s:la:Aeneis/Liber VIII\">8.420</a>:<dd><span class=\"Latn e-quotation\" lang=\"la\"><span class=\"q-hellip-sp\"></span><span class=\"q-hellip-b\">[</span>…<span class=\"q-hellip-b\">]</span><span class=\"q-hellip-b\"> </span> <b>strīdunt</b>que cavernīs / strictūrae Chalybum et fornācibus ignis anhēlat</span><dd>Chalybian ores <b>hiss</b> in the caverns, and from the furnace mouths puff the hot-panting fires</dd></dd>",
       "word": "strīdō",
-      "wordType": "verb"
+      "wordType": "verb",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -438786,7 +438788,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"la\">Mīles <b>vulnus</b> gravem habet.</i><dd><span class=\"e-translation\">The soldier has a serious <b>wound</b>.</span></dd>",
       "word": "vulnus",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
@@ -438807,7 +438810,8 @@
       "seen": 0,
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"la\"><b>Ter</b> clāmāvit.</i><dd><span class=\"e-translation\">He shouted <b>three times</b>.</span></dd>",
-      "word": "ter"
+      "word": "ter",
+      "learnedTime": 1
     },
     {
       "book": "Latin",
