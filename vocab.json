@@ -4900,7 +4900,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -36369,7 +36369,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -48938,7 +48938,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -52449,7 +52449,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -158452,7 +158452,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -164087,7 +164087,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -200074,7 +200074,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -207596,7 +207596,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -211700,7 +211700,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -245490,7 +245490,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "f",
@@ -291594,7 +291594,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -361505,7 +361505,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Der Stoff hat kleine <b>Noppen</b>.</i><dd><span class=\"e-translation\">The fabric has little <b>nubs</b>.</span></dd>",
       "word": "Noppe",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -381544,7 +381545,7 @@
       "grammar": [],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -390683,7 +390684,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Er <b>legt</b> die Fakten <b>dar</b>.</i><dd><span class=\"e-translation\">He <b>presents</b> the facts.</span></dd>",
       "word": "darlegen",
-      "wordType": "verb"
+      "wordType": "verb",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -402401,7 +402403,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Mein <b>Enkel</b> besucht mich am Sonntag.</i><dd><span class=\"e-translation\">My <b>grandson</b> visits me on Sunday.</span></dd>",
       "word": "Enkel",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -403058,7 +403061,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Das Baby <b>schlummert</b>.</i><dd><span class=\"e-translation\">The baby <b>slumbers</b>.</span></dd>",
       "word": "schlummern",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -411478,7 +411482,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Sie spricht <b>Walisisch</b>.</i><dd><span class=\"e-translation\">She speaks <b>Welsh</b>.</span></dd>",
       "word": "walisisch",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -411621,7 +411626,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Die Voraussetzungen <b>sind</b> <b>gegeben</b>.</i><dd><span class=\"e-translation\">The prerequisites <b>are given</b>.</span></dd>",
       "word": "gegeben sein",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
