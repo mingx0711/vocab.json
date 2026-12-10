@@ -37354,7 +37354,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -39466,7 +39466,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -40403,7 +40403,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -48897,7 +48897,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -113480,7 +113480,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -157325,7 +157325,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -160828,7 +160828,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -162600,7 +162600,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -165830,7 +165830,7 @@
       "gender": "neuter",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -167448,7 +167448,7 @@
       "grammar": [],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -181192,7 +181192,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -183712,7 +183712,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -211798,7 +211798,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -237760,7 +237760,7 @@
       "grammar": [],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -271490,7 +271490,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "f",
@@ -364263,7 +364263,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Er lernte <b>autodidaktisch</b>.</i><dd><span class=\"e-translation\">He learned <b>in a self-taught way</b>.</span></dd>",
       "word": "autodidaktisch",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -377962,7 +377963,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -408632,7 +408633,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": "",
       "quizResults": [
         "n",
