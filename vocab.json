@@ -33408,7 +33408,7 @@
       "grammar": [],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -36970,7 +36970,7 @@
       "gender": "neuter",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -38396,7 +38396,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -38690,7 +38690,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -159703,7 +159703,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -162306,7 +162306,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -204426,7 +204426,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -205898,7 +205898,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -207330,7 +207330,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -209397,7 +209397,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -255096,7 +255096,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "f",
@@ -291086,7 +291086,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -348006,7 +348006,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -364159,7 +364159,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Er fährt ein <b>Rennrad</b>.</i><dd><span class=\"e-translation\">He rides a <b>racing bike</b>.</span></dd>",
       "word": "Rennrad",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -368642,7 +368643,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -393249,7 +393250,7 @@
       "grammar": [],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -411372,7 +411373,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Mit der Dummheit kämpfen Götter selbst <b>vergebens</b>.</i><dd><span class=\"e-translation\">Against stupidity, the gods themselves contend <b>in vain</b>.</span></dd>",
       "word": "vergebens",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -444791,7 +444793,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Jugendliche <b>drücken sich</b> oft durch extravagante Mode <b>aus</b>.</i><dd><span class=\"e-translation\">Young people often <b>express themselves</b> through extravagant fashion.</span></dd>",
       "word": "sich durch Mode ausdrücken",
-      "wordType": "verb"
+      "wordType": "verb",
+      "learnedTime": 1
     },
     {
       "book": "German",
