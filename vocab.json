@@ -622,7 +622,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "t",
@@ -33232,7 +33232,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -50256,7 +50256,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -52045,7 +52045,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -56976,7 +56976,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -57903,7 +57903,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -80563,7 +80563,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "f",
@@ -158495,7 +158495,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -160052,7 +160052,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [],
       "seen": 22,
@@ -180075,7 +180075,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -184535,7 +184535,7 @@
       "gender": "neuter",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -185737,7 +185737,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -214444,7 +214444,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -216635,7 +216635,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -255447,7 +255447,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -365185,7 +365185,7 @@
       "grammar": [],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -405260,7 +405260,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Das ist ein <b>tiefgründiger</b> Gedanke.</i><dd><span class=\"e-translation\">That is a <b>profound</b> thought.</span></dd>",
       "word": "tiefgründig",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -406695,7 +406696,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Das Essen <b>verdirbt</b> in der Hitze.</i><dd><span class=\"e-translation\">The food <b>spoils</b> in the heat.</span></dd>",
       "word": "verderben",
-      "wordType": "verb"
+      "wordType": "verb",
+      "learnedTime": 1
     },
     {
       "book": "German",
