@@ -44199,7 +44199,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -47154,7 +47154,7 @@
       "gender": "",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": "",
       "quizResults": [
         "n",
@@ -56232,7 +56232,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -164997,7 +164997,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -165348,7 +165348,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -167580,7 +167580,7 @@
       "gender": "neuter",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -169051,7 +169051,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -170905,7 +170905,7 @@
       "gender": "feminine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -183959,7 +183959,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 0,
+      "learnedTime": 1,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -245246,7 +245246,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -254548,7 +254548,7 @@
       "gender": null,
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -282201,7 +282201,7 @@
       "grammar": [],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -362069,7 +362069,7 @@
       "gender": "masculine",
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -366944,7 +366944,7 @@
       ],
       "hasChecked": true,
       "language": "de",
-      "learnedTime": 2,
+      "learnedTime": 3,
       "pronounciation": null,
       "quizResults": [
         "n",
@@ -392390,7 +392390,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Das Wasser <b>spritzt</b>.</i><dd><span class=\"e-translation\">The water <b>squirts</b>.</span></dd>",
       "word": "spritzen",
-      "wordType": "verb"
+      "wordType": "verb",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -399792,7 +399793,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Bitte schicken Sie die Daten <b>vorab</b>.</i><dd><span class=\"e-translation\">Please send the data <b>beforehand</b>.</span></dd>",
       "word": "vorab",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -402660,7 +402662,8 @@
       "snoozed": false,
       "usage": "<i class=\"Latn mention e-example\" lang=\"de\">Das Angebot ist breit <b>gefächert</b>.</i><dd><span class=\"e-translation\">The offer is widely <b>diversified</b>.</span></dd>",
       "word": "gefächert",
-      "wordType": "other"
+      "wordType": "other",
+      "learnedTime": 1
     },
     {
       "book": "German",
@@ -445386,7 +445389,8 @@
       "seen": 0,
       "snoozed": false,
       "word": "Lieferketten überwachen",
-      "wordType": "noun"
+      "wordType": "noun",
+      "learnedTime": 1
     },
     {
       "book": "German",
